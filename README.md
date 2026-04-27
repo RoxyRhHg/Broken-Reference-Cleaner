@@ -1,6 +1,7 @@
 # Broken Reference Cleaner
 
 An Obsidian plugin for scanning broken native Obsidian references and batch-deleting selected raw reference segments.
+一个可以批量查找并删除obsidian无效引用的插件
 
 ## Current scope
 
