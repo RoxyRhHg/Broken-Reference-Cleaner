@@ -1,0 +1,10 @@
+{
+  "id": "broken-reference-cleaner",
+  "name": "Broken Reference Cleaner",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "Scan Obsidian native broken references and let users batch-delete selected raw reference segments.",
+  "author": "RoxyRhhg",
+  "authorUrl": "https://github.com/RoxyRhhg",
+  "isDesktopOnly": false
+}
